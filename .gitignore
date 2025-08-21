@@ -1,0 +1,8 @@
+# Ignorar ambientes virtuais de qualquer projeto
+**/venv/
+
+# Ignorar arquivos de variáveis de ambiente em qualquer subpasta
+**/.env
+
+#se tiver outros tipos de env
+**/*.env
